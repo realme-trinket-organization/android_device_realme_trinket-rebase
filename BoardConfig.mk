@@ -162,7 +162,6 @@ TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/misc/config.fs
 
 # Platform
 TARGET_BOARD_PLATFORM := trinket
-TARGET_BOARD_PLATFORM_GPU := qcom-adreno610
 
 # Power
 BOARD_POWER_CUSTOM_BOARD_LIB := libpower_6125
