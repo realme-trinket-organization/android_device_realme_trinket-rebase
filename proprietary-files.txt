@@ -159,7 +159,9 @@ vendor/lib64/libbluetooth_audio_session_qti.so|c0dc1ffaa46202bb619e0a3154e87a6b9
 
 # Camera
 vendor/lib/hw/camera.trinket.so
+vendor/lib/libOPPORectify.so
 vendor/lib/libOccluDetect.so
+vendor/lib/libOppoPreviewBokeh.so
 vendor/lib/libPerfectlyClearCrux.so
 vendor/lib/libSNPE.so
 vendor/lib/libSTDualCamCaptureBokeh.so
@@ -189,6 +191,8 @@ vendor/lib/libmmqjpegdma.so
 vendor/lib/libmpbase.so
 vendor/lib/libnnp.so
 vendor/lib/libocam_common.so
+vendor/lib/liboppo_aisd.so
+vendor/lib/liboppo_platform_hwi.so
 vendor/lib/libremosaic_daemon.so
 vendor/lib/librpmbengclient.so
 vendor/lib/libseemore.so
@@ -3106,16 +3110,6 @@ vendor/lib/vendor.oppo.hardware.hypnus@1.0.so
 vendor/lib64/hw/vendor.oppo.hardware.hypnus@1.0-impl.so
 vendor/lib64/libhypnusclient.so
 vendor/lib64/vendor.oppo.hardware.hypnus@1.0.so
-
-# Oppo (Ktv)
-vendor/bin/hw/vendor.oppo.hardware.ktv@1.0-service
-vendor/etc/init/vendor.oppo.hardware.ktv@1.0-service.rc
-vendor/lib/libOPPORectify.so
-vendor/lib/libOppoPreviewBokeh.so
-vendor/lib/liboppo_aisd.so
-vendor/lib/liboppo_platform_hwi.so
-vendor/lib64/hw/vendor.oppo.hardware.ktv@1.0-impl.so
-vendor/lib64/vendor.oppo.hardware.ktv@1.0.so
 
 # Pasr - from laurel_sprout V12.0.26.0.RFQMIXM
 vendor/bin/hw/vendor.qti.power.pasrmanager@1.0-service|fd77dd9d01e14486b49d1f926607d3e9b15d9b8a
