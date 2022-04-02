@@ -839,6 +839,7 @@ function configure_zram_parameters() {
 
     # Enable lz4 zram compression for all targets.
     echo lz4 > /sys/block/zram0/comp_algorithm
+    echo 0 > /proc/sys/vm/page-cluster
 
     if [ -f /sys/block/zram0/disksize ]; then
         if [ -f /sys/block/zram0/use_dedup ]; then
