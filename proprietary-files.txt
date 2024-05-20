@@ -3015,7 +3015,6 @@ vendor/lib64/libkeymasterutils.so|db21b2fec8e5808c562665746d0394575004070b
 vendor/lib64/libqtikeymaster4.so|a338e67abfd6facf66577f3c61404e46ec81669d
 
 # Listen - from RMX2050 RKQ1.200903.002
-vendor/lib/hw/sound_trigger.primary.trinket.so|6643ea8b829b0119de7d8ff8b5d1cbf21b05dd62
 vendor/lib/libadpcmdec.so|491fedbdcf9a395340ce4142c277156c0056bcf8
 vendor/lib/libgcs-calwrapper.so|b304aeed8102684f5bf00057a43d989579bedeb2
 vendor/lib/libgcs-ipc.so|5d5f4fe442a5f6164d0f8e8cd9b13f15a30c45c2
@@ -3023,7 +3022,6 @@ vendor/lib/libgcs-osal.so|0e762ecaf6b0d59e5322323b0fef17e8c76d0b4a
 vendor/lib/libgcs.so|fffa23842386ed0565559309efdcb073b64780d4
 vendor/lib/liblistensoundmodel2.so|dac0e3e7d24c0ec3d9eab67976a2fecd08b6bb72
 vendor/lib/libsmwrapper.so|e68b476ab54c68be6fc8dc2e35ea7936ca669586
-vendor/lib64/hw/sound_trigger.primary.trinket.so|127a06fe1eaf0b8a4dab4cf469f1c3e936f99544
 vendor/lib64/libgcs-calwrapper.so|3fd83911cfb5c1a1778820bc51e21771750488d4
 vendor/lib64/libgcs-ipc.so|f7ebf45f9f271d56c17d4c33637482b2b6308458
 vendor/lib64/libgcs-osal.so|e5cd3ed3385b3797a67a8f4519eb59d63ae0a5d4

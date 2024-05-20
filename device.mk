@@ -421,6 +421,10 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/oppo \
     vendor/nxp/opensource/pn5xx
 
+# Soundtrigger
+PRODUCT_PACKAGES += \
+    sound_trigger.primary.trinket
+
 # Tetheroffload
 PRODUCT_PACKAGES += \
     ipacm \
