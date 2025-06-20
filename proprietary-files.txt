@@ -8,41 +8,53 @@ vendor/lib64/libacdb-fts.so
 vendor/lib64/libacdbloader.so
 vendor/lib64/libacdbrtac.so
 
-# ADSP
-vendor/bin/adsprpcd
-vendor/lib/libadsp_default_listener.so
-vendor/lib/libadsprpc.so
-vendor/lib/libmdsprpc.so
-vendor/lib/libsdsprpc.so
-vendor/lib64/libadsp_default_listener.so
-vendor/lib64/libadsprpc.so
-vendor/lib64/libmdsprpc.so
-vendor/lib64/libsdsprpc.so
+# ADSP - from RMX2050 RKQ1.200903.002
+vendor/bin/adsprpcd|b736b00857d64e74a3b9be887215124d186f95d5
+vendor/etc/init/vendor.qti.adsprpc-sscrpc-service.rc|f34d2b7067b6f2fd8c6b79ad4a9e1b3621ab5a6c
+vendor/lib/libadsp_default_listener.so|0376a56ab5d88e5d118e37f6e6371b30746a97e2
+vendor/lib/libadsprpc.so|1a65103c7891a1fd8019f9dad8d2ec90886fbd8e
+vendor/lib/libmdsprpc.so|1748f39b97ab5800c1269d082acb4f5a5f1d6eb2
+vendor/lib/libsdsprpc.so|a34724cd8864154124d50bdb838a7bee9aa2fa14
+vendor/lib64/libadsp_default_listener.so|0324e797f6fdd15680df7fdacc51f713e40b9806
+vendor/lib64/libadsprpc.so|b68759d2494f3ae742debe8e47711a060f282640
+vendor/lib64/libmdsprpc.so|bee4ab1670bd588dc32a40a3d7d2d32f894634f9
+vendor/lib64/libsdsprpc.so|b0d5ae800c878103f94f162647c559320107d452
 
-# ADSP Modules
-vendor/lib/rfsa/adsp/libVC1Dec.so
-vendor/lib/rfsa/adsp/libVC1DecDsp_skel.so
-vendor/lib/rfsa/adsp/libVDHexagonBlurless_skel.so
-vendor/lib/rfsa/adsp/libVDHexagonBlurless_v2_skel.so
-vendor/lib/rfsa/adsp/libVDHexagonSuperPhoto_skel.so
-vendor/lib/rfsa/adsp/libapps_mem_heap.so
-vendor/lib/rfsa/adsp/libarcsoft_dualcam_refocus_skel.so
-vendor/lib/rfsa/adsp/libarcsoft_hdrplus_hvx_skel.so
-vendor/lib/rfsa/adsp/libclock_adjust_skel.so
-vendor/lib/rfsa/adsp/libdepthmap_skel.so
-vendor/lib/rfsa/adsp/libdspCV_skel.so
-vendor/lib/rfsa/adsp/libfastcvadsp.so
-vendor/lib/rfsa/adsp/libfastcvdsp_skel.so
-vendor/lib/rfsa/adsp/libhexagon_nn_skel.so
-vendor/lib/rfsa/adsp/libsnpe_dsp_v66_domains_v2_skel.so
-vendor/lib/rfsa/adsp/libsns_device_mode_skel.so
-vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
-vendor/lib/rfsa/adsp/libthread_blur_skel.so
-
-# ADSP Modules (dirac)
-vendor/lib/rfsa/adsp/dirac.so
-vendor/lib/rfsa/adsp/dirac_resource.dar
-vendor/lib/rfsa/adsp/libdirac-capiv2.so
+# ADSP Modules - from RMX2050 RKQ1.200903.002
+odm/lib/rfsa/adsp/dirac.so|7af1ae55f335ef0d5e4c65f8707902110f8f720e
+odm/lib/rfsa/adsp/dirac_resource.dar|a5108c4ddb4a8b7410eca56e16fbd6ae7667fae1
+odm/lib/rfsa/adsp/libVDHexagonBlurless_v2_skel.so|d23f71ea10130a75b64ce41f79cf9ac496afab9e
+odm/lib/rfsa/adsp/libarcsoft_hdrplus_hvx_skel.so|7837209786c1170175c1eb5287f6f12a958a54b1
+odm/lib/rfsa/adsp/libc++.so.1|be7a674d98d3d7fb055c875e9a0c15d3709a001d
+odm/lib/rfsa/adsp/libc++abi.so.1|c44ab80c66384a06c974c4b97ec20cac8994fcb9
+odm/lib/rfsa/adsp/libdirac-capiv2.so|de92e6ec7966451b103c616837303b4b9fb60d26
+odm/lib/rfsa/adsp/libktvdrc.so|0343951de77f4cc649754c9f5846fdc5c103a951
+odm/lib/rfsa/adsp/libktveffect.so|5fe297341dcb45347b4fe930d6cba7d9ac126448
+odm/lib/rfsa/adsp/libktveq.so|b66772d4e63b7c79b01bf38a2332b5ad998af60b
+odm/lib/rfsa/adsp/libktvns.so|ee57a7de79c6e10d9170d62d5e15bb264db6aa14
+odm/lib/rfsa/adsp/libktvpitchshift.so|7d195d6ab1e0e3beb6af81312b3b10f3d4f92b4c
+odm/lib/rfsa/adsp/libktvreverb.so|de72acf8ad005c2eb5bf205fb6b5da3d8d7df7f9
+odm/lib/rfsa/adsp/libktvvolume.so|c3390e9358614f941f597f37721a9c0864e8df4e
+odm/lib/rfsa/adsp/libsnpe_dsp_domains_skel.so|a1810f1044134fb36037bb4db37a9fa89f8b1405
+odm/lib/rfsa/adsp/libsnpe_dsp_skel.so|be621ce99ba3ea03358e4d73edb39782cda0c70b
+odm/lib/rfsa/adsp/libsnpe_dsp_v65_domains_v2_skel.so|d724f312d2f9519393c967b64f0a41d61d284e4a
+odm/lib/rfsa/adsp/libsnpe_dsp_v66_domains_v2_skel.so|4659105d1ca963ddfab1560e21009107b8cc520d
+vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDAD_Enco.so|936d440dc25c049efe71d9fe404b8c141250dcc6
+vendor/lib/rfsa/adsp/capi_v2_dap_cpdp.so|89f6e7dc0100e3533abfd165556fca3563a78ae3
+vendor/lib/rfsa/adsp/libVC1Dec.so|732ede3ede9e6e1b09c439156f62a07d8fa0ee3e
+vendor/lib/rfsa/adsp/libVC1DecDsp_skel.so|eff059c5a29a44d205bd60ad24aecc46416e939e
+vendor/lib/rfsa/adsp/libapps_mem_heap.so|1cdac354c585c0d236d77b0888ebd5894b333326
+vendor/lib/rfsa/adsp/libdepthmap_skel.so|b763ef53e1dfd30963f7a0a26dea7753f24e1926
+vendor/lib/rfsa/adsp/libdspCV_skel.so|c6034c389845a94a4054dd0fe9a0381adbf086e5
+vendor/lib/rfsa/adsp/libfastcvadsp.so|5c86de2533d60534ce5b07e6be13bcf988e4b03b
+vendor/lib/rfsa/adsp/libfastcvdsp_skel.so|50ac955393bfae796e5fcaccad0bd8c90bd5d16a
+vendor/lib/rfsa/adsp/libhexagon_nn_skel.so|55d2c71535acdcbbdd7b0a3fe475249c8d99eb08
+vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so|44ee517f73908376a226f02a1ecd7ab22e5ae6ca
+vendor/lib/rfsa/adsp/libscveT2T_skel.so|e7b555579924337dc72badc71bdd49c13664454b
+vendor/lib/rfsa/adsp/libsnpe_dsp_v66_domains_v2_skel.so|4659105d1ca963ddfab1560e21009107b8cc520d
+vendor/lib/rfsa/adsp/libsns_device_mode_skel.so|733a5b8861bb6eb1285bb8982992531c94800997
+vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so|c30bb30eecf968e02f72c055d3cc13a7f769644f
+vendor/lib/rfsa/adsp/libthread_blur_skel.so|b7f81ac2361e1a6292f5ab829940253fe418b72c
 
 # Alarm - from laurel_sprout V12.0.26.0.RFQMIXM
 -product/app/PowerOffAlarm/PowerOffAlarm.apk|777f40db11a7bac9cb030e9254a894ed574f19d5
@@ -2736,6 +2748,13 @@ vendor/lib64/libbase64.so|caba4e42499d8e53e80c5e05313a36058ae5123e
 vendor/lib64/librmp.so|176aed768090f0c8b48cb6ad9e397b35f128b2a5
 vendor/lib64/libwvhidl.so|1abe83f22e9a32822c21c4963137f0df65c9bd3e
 
+# DSP - from RMX2050 RKQ1.200903.002
+vendor/bin/dspservice|00dcd6e79d32426b15ed2148bf3c05082c400c9e
+vendor/etc/init/vendor.qti.hardware.dsp@1.0-service.rc|fbf2bb38ca6bdddf98c7123da9e1f263a4eec55f
+vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy|b5075bcf4e885b01b25e7ecb3fdcf022977353ba
+vendor/lib/vendor.qti.hardware.dsp@1.0.so|e553aafebc4b5f2908fc03f29b086cd1261aa454
+vendor/lib64/vendor.qti.hardware.dsp@1.0.so|5f30d9c5fff738e6194a36a5b93372fa32ec0471
+
 # Factory
 product/framework/vendor.qti.hardware.factory-V1.0-java.jar
 product/framework/vendor.qti.hardware.factory-V1.1-java.jar
@@ -2965,7 +2984,6 @@ vendor/firmware/ipa_fws.mdt
 
 # Init scripts - from laurel_sprout V12.0.26.0.RFQMIXM
 vendor/etc/init/init.vendor.sensors.rc|76af799ee1c3b4a7fd0a29f1cb133e520e9721f2
-vendor/etc/init/vendor.qti.adsprpc-sscrpc-service.rc|96b08f4e97ef20e20a8d7f89212a5549abe66666
 vendor/etc/init/vendor.sensors.qti.rc|f34fc966af816b50f10ae7520b33863961a14478
 
 # Keystore
@@ -3537,8 +3555,6 @@ vendor/bin/hw/vendor.qti.hardware.scve.panorama@1.0-service
 vendor/etc/init/vendor.qti.hardware.scve.objecttracker@1.0-service.rc
 vendor/etc/init/vendor.qti.hardware.scve.panorama@1.0-service.rc
 vendor/lib/rfsa/adsp/libscveBlobDescriptor_skel.so
-vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so
-vendor/lib/rfsa/adsp/libscveT2T_skel.so
 vendor/lib/libfastcvdsp_stub.so
 vendor/lib/libfastcvopt.so
 vendor/lib/libscveBlobDescriptor.so
