@@ -142,8 +142,10 @@ on post-fs-data
 
     chmod 0666 /mnt/vendor/persist/WCNSS_qcom_cfg.ini
 
+    mkdir /data/vendor/nfc 0770 nfc nfc
+
 on property:ro.boot.product.hardware.sku=nfc
-    enable nqnfc_2_0_hal_service
+    enable vendor.nfc_hal_service
 
 on property:sys.boot_completed=1
     start oppoalgo_daemon
@@ -161,7 +163,8 @@ service vendor.cnss_diag /system/vendor/bin/cnss_diag -q -f -t HELIUM
     oneshot
     disabled
 
-service nqnfc_2_0_hal_service /vendor/bin/hw/vendor.nxp.hardware.nfc@2.0-service
+service vendor.nfc_hal_service /vendor/bin/hw/android.hardware.nfc@1.2-service
+    override
     class hal
     user nfc
     group nfc
