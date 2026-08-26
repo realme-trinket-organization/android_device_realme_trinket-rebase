@@ -143,7 +143,7 @@ vendor.power.pasr.enabled=false
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 ro.vendor.iocgrp.config=1
-vendor.debug.enable.memperfd=true
+vendor.debug.enable.memperfd=false
 
 # Radio
 persist.vendor.radio.apm_sim_not_pwdn=1
