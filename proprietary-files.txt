@@ -3314,8 +3314,6 @@ vendor/lib64/libqmi_csi.so|151585196b08a2b42389dab1461314ba0c4844a1
 vendor/lib64/libqmi_encdec.so|acfff1a63cbf216f7349e55668bef9d4eb2e1f00
 vendor/lib64/libqmiservices.so|766fb35c3a25f45106e8149146d7953f7168928d
 
-vendor/bin/rmt_storage
-vendor/etc/init/vendor.qti.rmt_storage.rc
 # Radio - from laurel_sprout V12.0.26.0.RFQMIXM
 -system_ext/app/DeviceInfo/DeviceInfo.apk|4e6e6c0dd95f1b42240d6bb92c9eb28567982c05
 -system_ext/app/QtiTelephonyService/QtiTelephonyService.apk|e49a21515412f6ac95fa982d8648f08c76c8411d
@@ -3618,6 +3616,10 @@ vendor/lib64/vendor.qti.ims.rcsconfig@2.0.so|dee439bc54d7708685fcb69848d3d6471c2
 vendor/lib64/vendor.qti.ims.rcsconfig@2.1.so|516268b5b3e044429f40b5101aa1f42563e9dcd2
 vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so|346a6f516637632cce8297f78227172d54d26040
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so|25517caf74691b812320b46b477a3f4161cc1bcf
+
+# Rmt Storage - from RMX2050 RKQ1.200903.002
+vendor/bin/rmt_storage|554a6c4f0de5d30fb3f38f324bdde6a74c829710
+vendor/etc/init/vendor.qti.rmt_storage.rc|bc212c6353c2ded44ae4d759605fbbe55aa4fa3f
 
 # Secure Element - from laurel_sprout V12.0.26.0.RFQMIXM
 vendor/bin/hw/vendor.qti.secure_element@1.2-service|3e7fc0b0255e45eafcff950634f53269e9cef420
