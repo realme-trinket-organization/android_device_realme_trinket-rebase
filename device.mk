@@ -192,6 +192,10 @@ PRODUCT_PACKAGES += \
     libhwbinder \
     libhwbinder.vendor
 
+# Hypnus
+PRODUCT_PACKAGES += \
+    libhypnusclient
+
 # Init
 PRODUCT_PACKAGES += \
     fstab.qcom \

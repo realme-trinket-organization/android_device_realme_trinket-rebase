@@ -28,6 +28,19 @@ if [ ! -f "$HELPER" ]; then
 fi
 source "${HELPER}"
 
+function blob_fixup() {
+    case "${1}" in
+        # Nothing is used from it, libhypnusclient is a stub in hardware/oppo
+        vendor/bin/hw/vendor.oppo.hardware.biometrics.fingerprint@2.1-service | \
+        vendor/lib/libarcvs.dep.so | \
+        vendor/lib/hw/camera.trinket.so | \
+        vendor/lib/hw/vendor.oppo.hardware.camera.oppoAlgoProcessService@1.0-impl.so | \
+        vendor/lib64/hw/vendor.oppo.hardware.camera.oppoAlgoProcessService@1.0-impl.so)
+            "${PATCHELF}" --remove-needed "vendor.oppo.hardware.hypnus@1.0.so" "${2}"
+            ;;
+    esac
+}
+
 # Default to sanitizing the vendor folder before extraction
 CLEAN_VENDOR=true
 
