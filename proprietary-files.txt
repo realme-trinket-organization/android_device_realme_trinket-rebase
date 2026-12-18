@@ -3226,6 +3226,14 @@ vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so|19a1f7ffb8118c207aa8cb23189966
 vendor/lib64/vendor.qti.hardware.qccvndhal@1.0-halimpl.so|8c85aec8456f69296722c10ae034bd228cd70be2
 vendor/lib64/vendor.qti.hardware.qccvndhal@1.0.so|711f50db51cd10607f9065998cac4521950c4d5a
 
+# QCV - from laurel_sprout V12.0.26.0.RFQMIXM
+vendor/bin/init.qti.qcv.sh|8ec2b4294c38daa4c7575cd19f6bc9a0b78a1a12
+vendor/etc/init/init.qti.qcv.rc|c0c97f5674e24307440da1e166dc405ac1694d55
+vendor/lib/libsoc_helper.so|a2cc9b021d3cf652a0346acafc9c6be4b27fd9cc
+vendor/lib/libsoc_helper_jni.so|fecef6412a7e2b8bf4a1d46310913b715d5a1604
+vendor/lib64/libsoc_helper.so|03e1d03ee5e3b8a333ad6976a3592cb53eac4f0c
+vendor/lib64/libsoc_helper_jni.so|b863ef4c878502b6b7fd96f430e42bbee5a1dcc1
+
 # Qdutils - from laurel_sprout V12.0.26.0.RFQMIXM
 vendor/lib/vendor.qti.hardware.qdutils_disp@1.0.so|59cefa436dba73efd4c5d506d0daa104a8b14a82
 vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so|7db1d6865fb1589e9e7f97c3e1c59ae5ab505ead
