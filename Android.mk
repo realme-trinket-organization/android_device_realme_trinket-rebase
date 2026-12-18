@@ -114,6 +114,15 @@ $(IMS_SYMLINKS): $(LOCAL_INSTALLED_MODULE)
 
 ALL_DEFAULT_INSTALLED_MODULES += $(IMS_SYMLINKS)
 
+ACDB_SYMLINK := $(TARGET_OUT_ODM)/etc/acdbdata/adsp_avs_config.acdb
+$(ACDB_SYMLINK): $(LOCAL_INSTALLED_MODULE)
+	@echo "ACDB link: $@"
+	@mkdir -p $(dir $@)
+	@rm -rf $@
+	$(hide) ln -sf /vendor/etc/acdbdata/$(notdir $@) $@
+
+ALL_DEFAULT_INSTALLED_MODULES += $(ACDB_SYMLINK)
+
 subdir_makefiles=$(call first-makefiles-under,$(LOCAL_PATH))
 $(foreach mk,$(subdir_makefiles),$(info including $(mk) ...)$(eval include $(mk)))
 endif
