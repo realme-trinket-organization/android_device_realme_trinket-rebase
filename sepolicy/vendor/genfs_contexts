@@ -1,0 +1,10 @@
+# Backlight
+genfscon sysfs /devices/platform/soc/5e00000.qcom,mdss_mdp/backlight/panel0-backlight    u:object_r:vendor_sysfs_graphics:s0
+
+# Camera
+genfscon sysfs /devices/platform/soc/5c00000.qcom,msm-cam                                                       u:object_r:vendor_sysfs_camera:s0
+genfscon sysfs /devices/platform/soc/5c0c000.qcom,cci/5c0c000.qcom,cci:qcom,camera@0/video4linux/video3/name    u:object_r:vendor_sysfs_camera:s0
+genfscon sysfs /devices/platform/soc/5c0c000.qcom,cci/5c0c000.qcom,cci:qcom,camera@1/video4linux/video4/name    u:object_r:vendor_sysfs_camera:s0
+genfscon sysfs /devices/platform/soc/5c0c000.qcom,cci/5c0c000.qcom,cci:qcom,camera@2/video4linux/video5/name    u:object_r:vendor_sysfs_camera:s0
+genfscon sysfs /devices/platform/soc/5c0c000.qcom,cci/5c0c000.qcom,cci:qcom,camera@3/video4linux/video6/name    u:object_r:vendor_sysfs_camera:s0
+genfscon sysfs /devices/platform/soc/5c0c000.qcom,cci/5c0c000.qcom,cci:qcom,camera@4/video4linux/video7/name    u:object_r:vendor_sysfs_camera:s0
