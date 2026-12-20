@@ -129,10 +129,10 @@ persist.vendor.std_pd.disallowed=1
 persist.vendor.tb.disallowed=1
 
 # IMS
-persist.vendor.ims.disableADBLogs=0
-persist.vendor.ims.disableDebugLogs=0
-persist.vendor.ims.disableIMSLogs=0
-persist.vendor.ims.disableQXDMLogs=0
+persist.vendor.ims.disableADBLogs=1
+persist.vendor.ims.disableDebugLogs=1
+persist.vendor.ims.disableIMSLogs=1
+persist.vendor.ims.disableQXDMLogs=1
 persist.vendor.ims.dropset_feature=1
 persist.vendor.ims.rtp.enableqxdm=3
 persist.vendor.ims.vt.enableadb=3
