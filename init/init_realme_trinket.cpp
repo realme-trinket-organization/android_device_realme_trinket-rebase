@@ -109,7 +109,7 @@ void vendor_set_dalvik()
         heapmaxfree = "16m";
     } else {
         heapstartsize = "8m";
-        heapgrowthlimit = "256m";
+        heapgrowthlimit = "192m";
         heapsize = "512m";
         heaptargetutilization = "0.75";
         heapminfree = "2m";
