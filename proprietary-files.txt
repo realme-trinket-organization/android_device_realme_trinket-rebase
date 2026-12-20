@@ -3015,7 +3015,6 @@ vendor/lib64/libkeymasterutils.so|db21b2fec8e5808c562665746d0394575004070b
 vendor/lib64/libqtikeymaster4.so|a338e67abfd6facf66577f3c61404e46ec81669d
 
 # Listen - from RMX2050 RKQ1.200903.002
-vendor/lib/libadpcmdec.so|491fedbdcf9a395340ce4142c277156c0056bcf8
 vendor/lib/libgcs-calwrapper.so|b304aeed8102684f5bf00057a43d989579bedeb2
 vendor/lib/libgcs-ipc.so|5d5f4fe442a5f6164d0f8e8cd9b13f15a30c45c2
 vendor/lib/libgcs-osal.so|0e762ecaf6b0d59e5322323b0fef17e8c76d0b4a
