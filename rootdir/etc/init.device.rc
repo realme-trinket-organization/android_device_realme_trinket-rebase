@@ -148,21 +148,6 @@ on property:ro.boot.product.hardware.sku=nfc
 on property:sys.boot_completed=1
     start oppoalgo_daemon
 
-    #ifdef ODM_WT_EDIT
-    #Hao.liu@ODM_WT.BSP.Fingerprint.Secure, 2020/04/06,添加fpc指紋驱动节点的权限
-	chown system system  /sys/devices/platform/soc/soc:fpc1020/irq
-	chown system system  /sys/devices/platform/soc/soc:fpc1020/wakeup_enable
-	chown system system  /sys/devices/platform/soc/soc:fpc1020/compatible_all
-	chown system system  /sys/devices/platform/soc/soc:fpc1020/hw_reset
-
-	chmod 0660 /sys/devices/platform/soc/soc:fpc1020/irq
-	chmod 0660 /sys/devices/platform/soc/soc:fpc1020/irq_enable
-	chmod 0660 /dev/uinput
-	chmod 0660 /sys/devices/platform/soc/soc:fpc1020/wakeup_enable
-	chmod 0660 /sys/devices/platform/soc/soc:fpc1020/compatible_all
-	chmod 0660 /sys/devices/platform/soc/soc:fpc1020/hw_reset
-    #endif ODM_WT_EDIT
-
 service oppoalgo_daemon /vendor/bin/oppoalgo_daemon
     class late_start
     user camera
