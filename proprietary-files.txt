@@ -2794,9 +2794,6 @@ vendor/lib64/vendor.egistec.hardware.fingerprint@4.0.so
 vendor/lib64/vendor.oppo.hardware.commondcs@1.0.so
 vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
 
-# Fingerprint - from motorola/troika_retail/troika_sprout:10/QSBS30.62-17-17-10/169a7:user/release-keys
-vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service-rbs:vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service.rbs|ad879e7ed06f50c804e79fb9312614c4fdef49e5
-
 # Fingerprint firmware
 vendor/firmware/f_1511.b00
 vendor/firmware/f_1511.b01
