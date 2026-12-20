@@ -110,9 +110,7 @@ ro.telephony.iwlan_operation_mode=legacy
 telephony.lteOnCdmaDevice=1
 
 # Surfaceflinger
-debug.sf.disable_backpressure=1
 debug.sf.enable_hwc_vds=1
-debug.sf.latch_unsignaled=1
 persist.sys.sf.color_saturation=1.0
 
 # Time
