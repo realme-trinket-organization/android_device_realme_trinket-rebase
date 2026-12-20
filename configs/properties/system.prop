@@ -55,6 +55,10 @@ ro.hwui.text_small_cache_width=1024
 ro.hwui.texture_cache_flushrate=0.4
 ro.hwui.texture_cache_size=48
 
+# LMKD
+ro.lmk.use_minfree_levels=false
+ro.lmk.use_psi=true
+
 # IMS
 persist.dbg.volte_avail_ovr=1
 persist.dbg.vt_avail_ovr=1
