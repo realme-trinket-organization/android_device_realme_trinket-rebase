@@ -76,9 +76,7 @@ vendor/lib/libaudcal.so
 vendor/lib/libaudioalsa.so
 vendor/lib/libaudioconfigstore.so
 vendor/lib/libaudioparsers.so
-vendor/lib/libdrc.so
 vendor/lib/libqtigef.so
-vendor/lib/libsurround_3mic_proc.so
 vendor/lib64/libadiertac.so
 vendor/lib64/libaudcal.so
 vendor/lib64/libaudioalsa.so
@@ -165,7 +163,6 @@ vendor/lib/libOppoPreviewBokeh.so
 vendor/lib/libPerfectlyClearCrux.so
 vendor/lib/libSNPE.so
 vendor/lib/libSTDualCamCaptureBokeh.so
-vendor/lib/libSTdisp.so
 vendor/lib/libVDBlurlessAPI_v2.so
 vendor/lib/libVDDualCameraBlurlessAPI.so
 vendor/lib/libVDPostureDetection.so
@@ -176,7 +173,6 @@ vendor/lib/libcamera_core_hwi.so
 vendor/lib/libcapiv2svacnn.so
 vendor/lib/libcapiv2vop.so
 vendor/lib/libcvface_api.so
-vendor/lib/libdepthmap.so
 vendor/lib/libdepthmapwrapper.so
 vendor/lib/libflash_pmic.so
 vendor/lib/libhal_dbg.so
@@ -189,7 +185,6 @@ vendor/lib/libmmjpeg.so
 vendor/lib/libmmqjpeg_codec.so
 vendor/lib/libmmqjpegdma.so
 vendor/lib/libmpbase.so
-vendor/lib/libnnp.so
 vendor/lib/libocam_common.so
 vendor/lib/liboppo_aisd.so
 vendor/lib/liboppo_platform_hwi.so
@@ -198,19 +193,13 @@ vendor/lib/librpmbengclient.so
 vendor/lib/libseemore.so
 vendor/lib/libsnpe_dsp_domains_v2.so
 vendor/lib/libsnpeml.so
-vendor/lib/libst_personblur.so
 vendor/lib/libst_segmentation.so
-vendor/lib/libstblur_capture_api.so
 vendor/lib/libstface_fd_api.so
 vendor/lib/libstface_seg_ocl.so
-vendor/lib/libstfaceunlockocl.so
-vendor/lib/libswresample.so
-vendor/lib/libswscale.so
 vendor/lib/libswvdec.so
 vendor/lib/libsymphony-cpu.so
 vendor/lib/libsymphonypower.so
 vendor/lib/libthread_blur.so
-vendor/lib/libvideoutils.so
 vendor/lib64/libVDBlurlessAPI_v2.so
 vendor/lib64/libcapiv2svacnn.so
 vendor/lib64/libcapiv2vop.so
@@ -1817,7 +1806,6 @@ vendor/lib/libOmxAmrDec.so|2b43cfe3bc067c27e8d2e881788dc5137ba162ea
 vendor/lib/libOmxAmrwbplusDec.so|95b3993b1dd5bdbb89527efdfb1ee2652444bfbd
 vendor/lib/libOmxApeDec.so|2b8be4ea0417834c98f1535c2693a2d9a6d96161
 vendor/lib/libOmxApeDecSw.so|281c7f2ea570dab8d1ae73a385b62ad015a6dbf9
-vendor/lib/libOmxDsdDec.so|2ed9ab0f0768c8cfd223762e09fb73a4e92423b0
 vendor/lib/libOmxEvrcDec.so|0c3e26a429e23666b2b06244c4a311ede42edc31
 vendor/lib/libOmxG711Dec.so|53c62d6e18a5f26a37b8b52ead0f08ee2d1568ad
 vendor/lib/libOmxQcelp13Dec.so|b567afbd22c16ca00428222dd5fb4467748c3e22
@@ -2568,12 +2556,10 @@ system_ext/etc/init/wfdservice.rc|aab7aecb01c359fd521c99957c4d5bfd16a8dfae
 system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml|828999946f9dfef98f17f42a1c8daba47c2c442d
 system_ext/etc/seccomp_policy/wfdservice.policy|fcd493de8a282c3776740d389280dbe103b6be6d
 system_ext/etc/wfdconfigsink.xml|eeaf6d97db961a2af25614390bf7c183b736e9db
-system_ext/lib/com.qualcomm.qti.wifidisplayhal@1.0.so|d1b42bfb512a6573155308ce0eab892d1ceb2ccc
 system_ext/lib/libmmosal.so|175c890c965a14043777000cd2cfc20264b04810
 system_ext/lib/libmmparser_lite.so|7ab100cb35ffc038f74e2c9f12bc3904bfe646aa
 system_ext/lib/libmmrtpdecoder.so|e50c35366bd428ac29e8a828cfd6b22aa08a0a55
 system_ext/lib/libmmrtpencoder.so|5614934db1f7302b91abf5ed123132b346b24038
-system_ext/lib/libwfdaac.so|04d6ee30ecea51baab290212c79f04b48054b848
 system_ext/lib/libwfdavenhancements.so|34350f180b200f3f62c9a6bc69c70ec12df7c99b
 system_ext/lib/libwfdclient.so|e2435057bf9499ee4f8b82e96adf79d307425818
 system_ext/lib/libwfdcommonutils.so|f6aabfd8ef7c661e84812216edf6092b125250ae
